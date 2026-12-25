@@ -2,7 +2,7 @@
   <img
     src="https://raw.githubusercontent.com/PrithviRajVerma/PrithviRajVerma/main/assets/banner.svg"
     width="100%"
-    alt="Hi, I'm Prithvi Raj - Backend Developer"
+    alt="Hi, I'm Prithvi Raj - Full Stack Developer"
   />
 </p>
 
@@ -13,20 +13,21 @@
 
 ## 👨‍💻 About Me
 
-I'm **Prithvi Raj**, a Backend Developer. I build scalable backend systems, clean APIs, and reliable data layers that power real-world applications.
+I'm **Prithvi Raj**, a Full Stack Developer. I build scalable web applications, clean APIs, and intuitive user interfaces backed by reliable data layers.
 
-- 🚀 Backend developer focused on clean, production-ready services
-- ⚙️ I enjoy designing REST APIs, working with databases, and building systems that scale
+- 🚀 Full Stack Developer focused on clean, production-ready applications
+- ⚙️ I enjoy designing REST APIs, building interactive interfaces, and working with databases
 - ⚡ Passionate about clean architecture, performance, and maintainable code
-- 🧠 Always learning, currently exploring backend architecture and system design
+- 🧠 Always learning, currently exploring full stack architecture and system design
 
 ## 🧩 What I Build
 
 | Area | Focus |
 | :-- | :-- |
-| REST APIs & services | Spring Boot, Express, FastAPI |
-| Data layer | PostgreSQL, MongoDB, Redis, and SQL |
-| Web interfaces | HTML, CSS, React |
+| Frontend | React, HTML, CSS, TypeScript |
+| Backend & APIs | Spring Boot, Express, FastAPI |
+| Data layer | PostgreSQL, MongoDB, Redis, SQL |
+| DevOps & Cloud | AWS, Docker, GitHub Actions |
 | Developer workflow | Git, GitHub, IntelliJ, VS Code, Claude Code |
 
 ## 🛠️ Tech Stack
@@ -81,12 +82,14 @@ I'm **Prithvi Raj**, a Backend Developer. I build scalable backend systems, clea
 
 ## 🎯 How I Work
 
-I care about more than getting endpoints to respond. I build with clear structure, thoughtful database design, and an eye on performance from the beginning. My goal is simple: create backend systems that are dependable and easy to grow.
+I care about building complete applications, from intuitive user interfaces to robust backend services. I focus on clear architecture, seamless API integration, thoughtful database design, and performance from the beginning. My goal is to create reliable, scalable, and user-friendly applications.
 
 ## 🌱 Currently Growing In
 
-- Backend architecture and system design
-- Building scalable, performance-minded services
+- Full stack development and application architecture
+- System design and scalable web applications
+- Frontend performance and backend optimization
+- Cloud deployment and DevOps practices
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=38B2AC&height=120&section=footer" alt="Footer wave" />
